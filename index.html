@@ -111,23 +111,23 @@
             <a href="#contact" class="btn btn-secondary">
               <i class="fas fa-paper-plane"></i> Hire Me
             </a>
-            <a href="#resume" class="btn btn-outline">
+            <a href="CV.pdf" class="btn btn-outline" download="Sumit_Singh_CV.pdf">
               <i class="fas fa-file-download"></i> Download CV
             </a>
           </div>
 
           <div class="hero-stats">
             <div class="stat-item">
-              <h3>6+</h3>
+              <h3>10+</h3>
               <p>Projects Completed</p>
             </div>
             <div class="stat-item">
-              <h3>12+</h3>
+              <h3>30+</h3>
               <p>GitHub Contributions</p>
             </div>
             <div class="stat-item">
-              <h3>0</h3>
-              <p>Years Experience</p>
+              <h3>Fresher</h3>
+              <p>Entry Level</p>
             </div>
             <div class="stat-item">
               <h3>15+</h3>
@@ -493,7 +493,7 @@
         </div>
 
         <div class="resume-cta">
-          <a href="CV.pdf" class="btn btn-primary" id="downloadResumeBtn">
+          <a href="CV.pdf" class="btn btn-primary" id="downloadResumeBtn" download="Sumit_Singh_CV.pdf">
             <i class="fas fa-file-pdf"></i> Download Full Resume (PDF)
           </a>
           <a href="#portfolio" class="btn btn-outline">
@@ -792,7 +792,9 @@
           </div>
 
           <div class="contact-form-container">
-            <form id="contactForm" class="contact-form" action="https://formspree.io/f/xxxxabcd" method="POST">
+            <form id="contactForm" class="contact-form" action="https://formspree.io/f/mwvydoje" method="POST">
+              <input type="hidden" name="_replyto" value="sumitsinghraj751@gmail.com">
+              <input type="hidden" name="_next" value="thanks.html">
               <div class="form-group">
                 <input type="text" name="name" id="contactName" placeholder="Your Name" required />
                 <label for="contactName">Full Name</label>
@@ -877,8 +879,9 @@
           <div class="footer-newsletter">
             <h4>Stay Updated</h4>
             <p>Get my latest cyber security updates.</p>
-            <form id="newsletterForm" class="newsletter-form">
-              <input type="email" placeholder="Your email address" required />
+            <form id="newsletterForm" class="newsletter-form" action="https://formspree.io/f/mwvydoje" method="POST">
+              <input type="email" name="email" placeholder="Your email address" required />
+              <input type="hidden" name="_subject" value="New newsletter subscriber" />
               <button type="submit">
                 <i class="fas fa-paper-plane"></i>
               </button>
@@ -950,6 +953,6 @@
       </div>
     </div>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=4"></script>
   </body>
 </html>
